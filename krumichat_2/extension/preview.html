@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>くるみチャットボットプレビュー</title>
+<style>
+  html, body { margin: 0; height: 100%; font-family: system-ui, 'Noto Sans JP', sans-serif; background: #f6f7f8; color: #555; }
+  .stage-note { position: absolute; inset: 0 0 auto 0; padding: 10px 12px; font-size: 12px; }
+  #linkNote { position: fixed; left: 8px; right: 8px; top: 8px; z-index: 2147483647; background: #fff8e1; border: 1px solid #e0c36a; padding: 6px 10px; font-size: 12px; border-radius: 6px; word-break: break-all; }
+  #linkNote[hidden] { display: none; }
+</style>
+</head>
+<body>
+<p class="stage-note">プレビュー：右下（または左下）の起動ボタンから会話を確認できます。</p>
+<div id="linkNote" hidden role="status"></div>
+<script src="shared/runtime.js"></script>
+<script src="preview.js"></script>
+</body>
+</html>
